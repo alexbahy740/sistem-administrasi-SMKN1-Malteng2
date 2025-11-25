@@ -1,0 +1,29 @@
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE Files
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+
+# Config files with sensitive data
+config.json
+credentials.json
+.env
+
+# Node modules (if using clasp)
+node_modules/
+
+# Google Apps Script
+.clasp.json
+appsscript.json
